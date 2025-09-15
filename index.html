@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Recetario | Home</title>
+        <!--hoja de estilos css-->
+        <link rel="stylesheet" href="assets/css/index.css">
+
+        <!--fuente avenir next-->
+        <link href="https://fonts.googleapis.com/css2?family=Avenir+Next&display=swap" rel="stylesheet">
+
+        <!--font awesome-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+        <!--favicon-->
+        <link rel="icon" href="assets/img/logo-favicon.png">
+
+    </head>
+    <body>
+        <header>
+           
+            <!--inicio navbar-->
+            <nav class="navbar navbar-expand-lg fondo-navbar">
+                <div class="container">
+                <!--logo-->
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/img/logo-recetario-veggie.png" alt="logo recetario veggie">
+                </a>
+            
+                <!--botón hamburguesa-->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            
+                <!--contenedor colapsable-->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    
+                    <div class="d-flex justify-content-between w-100">
+                    
+                <!--Elementos nav-->
+                    <ul class="navbar-nav mx-auto gap-5">
+                        <li class="nav-item">
+                        <a class="nav-link" href="about.html">Sobre nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#listado">Listado de recetas</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#suscribete">Suscríbete</a>
+                        </li>
+                    </ul>
+            
+                <!--Botón verde nav (revisar porque no cambia de color sin la clase personalizada)--> 
+                    <button class="btn boton-verde btn-sm">Aportar receta</button>
+                    </div>
+                </div>
+                </div>
+            </nav>
+            <!--fin navbar-->   
+        </header>
+
+        <main>
+            <section>
+                <article>
+                    
+                    <!--inicio carrousel-->
+                    <div class="container-fluid">   
+
+                        <div id="carouselExampleIndicators" class="carousel slide">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                            </div>
+
+                            <div class="carousel-inner">
+
+                                <!--primera imagen carrousel-->
+                                <div class="carousel-item active position-relative">
+                                    <img src="assets/img/imagen-mujer-cocinando.jpg" class="d-block w-100" alt="imagen mujer cocinando">
+                                    <div class="carousel-caption position-absolute top-50 start-50 translate-middle text-center text-white w-100 p-3">
+                                        <h1 class="display-1 fw-bold">Recetas para todos</h1>
+                                        <h2 >"Comida casera: Nutrientes para el cuerpo, bienestar para la mente."</h2>
+                                        
+                                    </div>
+                                </div>
+
+                                <!--segunda imagen carrusel-->
+                                <div class="carousel-item position-relative">
+                                    <img src="assets/img/imagen-berenjena-queso-feta.jpg" class="d-block w-100" alt="imagen plato berenjenas con queso feta">
+                                    <div class="carousel-caption position-absolute top-50 start-50 translate-middle text-center text-white w-100 p-3">
+                                        <h2>Aprende recetas fáciles y deliciosas</h2>
+                                    </div>
+                                </div>
+
+                                <!--tercera imagen carrusel-->
+                                <div class="carousel-item position-relative">
+                                    <img src="assets/img/imagen-cocina-frutas.jpg" class="d-block w-100" alt="imagen frutas">
+                                    <div class="carousel-caption position-absolute top-50 start-50 translate-middle text-center text-white w-100 p-3">
+                                        <h2>Fortalece tu salud física y mejora tu bienestar emocional<h2>                                        
+                                    </div>
+                                </div>
+
+                            </div>                           
+
+                        </div>
+                    </div>
+                    <!--fin carrusel-->
+                                                
+                </article>
+            </section>
+
+            <section>
+                <article>
+                    <!--titulo segunda sección-->
+
+                    <div class="container">
+                        <h2 class="mt-5 mb-5 fw-bold">Lo último del blog</h2>
+                    
+                        <!--Contenedor 1-->
+                        <div class="fondo-verde-custom p-3 rounded mb-4">
+                            <div class="row">
+                                <!--imagen-->
+                                <div class="col-md-4">
+                                    <img src="assets/img/imagen-pasta-masa-casera.jpg" alt="Imagen pasta casera hecha a mano" class="img-fluid">
+                                </div>
+                    
+                                <!--título y texto principal-->
+                                <div class="col-md-8">
+                                    <h2>Prepara pasta casera</h2>
+                                    <p>Cocinar pasta casera es un acto de amor que comienza con harina, huevos y sal. Se amasa la mezcla hasta obtener una masa suave y homogénea, luego se deja reposar para que sea más fácil de estirar. Tras estirar la masa, se corta en la forma deseada y se cocina en agua hirviendo por unos minutos. Mientras la pasta reposa, puedes preparar una salsa casera, ya sea de tomate, ajo o crema. Al final, tendrás un plato delicioso, fresco y lleno de sabor, perfecto para compartir con seres queridos. ¡La pasta casera hecha con cariño es una experiencia única!</p>
+                                    
+                                    <div class="d-flex justify-content-start gap-3">
+                                        <div class="icono">
+                                            <i class="fas fa-share-alt fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-thumbs-up fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-arrow-right fa-1x"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!--Contenedor 2-->
+                        <div class="p-3 fondo-gris-claro rounded mb-4">
+                            <div class="row">
+                                <!--Columna de imagen-->
+                                <div class="col-md-4">
+                                    <img src="assets/img/imagen-alinos.jpg" alt="Imagen aliños" class="img-fluid">
+                                </div>
+                    
+                                <!--Columna de título y texto principal-->
+                                <div class="col-md-8">
+                                    <h2>No le temas a los aliños</h2>
+                                    <p>Usar aliños con amor transforma cualquier platillo, realzando los sabores con dedicación. Comienza eligiendo ingredientes frescos, como aceites de oliva, vinagres o especias. La clave está en las proporciones, pero la creatividad juega un papel fundamental, ajustando los ingredientes hasta encontrar la combinación perfecta. Mezcla con paciencia, dejando que cada aliño sea una expresión de tu cariño por la cocina. Cada gota que añades es un gesto de amor. No solo es un aderezo, sino una forma de compartir lo mejor de ti. Con el toque adecuado, tus platos se convierten en una experiencia única. ¡Los aliños hechos con amor son un toque mágico en cualquier receta!</p>
+                    
+                                    <div class="d-flex justify-content-start gap-3">
+                                        <div class="icono">
+                                            <i class="fas fa-share-alt fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-thumbs-up fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-arrow-right fa-1x"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!--Contenedor 3-->
+                        <div class="p-3 fondo-gris-claro rounded mb-4">
+                            <div class="row">
+                                <!--Columna de imagen-->
+                                <div class="col-md-4">
+                                    <img src="assets/img/imagen-masa-empanadas.jpg" alt="Imagen mujer cortando masa" class="img-fluid">
+                                </div>
+                    
+                                <!--Columna de título y texto principal-->
+                                <div class="col-md-8">
+                                    <h2>El secreto está en la masa</h2>
+                                    <p>El amasado es clave para obtener una masa de empanadas suave y crujiente. Comienza con los ingredientes fríos, especialmente la manteca, para lograr una textura hojaldrada. Al mezclar la harina con la manteca, asegúrate de trabajar la mezcla con las yemas de los dedos, evitando que se derrita la manteca. Agrega el agua poco a poco, sintiendo la masa cambiar de textura. Amasa con paciencia, sin apresurarte, hasta que la masa sea suave y no se pegue a las manos. Deja reposar la masa durante al menos 30 minutos para que se relaje. Un buen reposo ayuda a que la masa se estire mejor. Recuerda que un amasado amoroso es el secreto para obtener una empanada perfecta.</p>
+                    
+                                    <div class="d-flex justify-content-start gap-3">
+                                        <div class="icono">
+                                            <i class="fas fa-share-alt fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-thumbs-up fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-arrow-right fa-1x"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!--contenedor 4-->
+                        <div class="p-3 fondo-gris-claro rounded mb-4">
+                            <div class="row">
+                                <!--Columna de imagen-->
+                                <div class="col-md-4">
+                                    <img src="assets/img/imagen-tabla-cocina.jpg" alt="Imagen verduras en tabla de cocina" class="img-fluid">
+                                </div>
+                    
+                                <!--Columna de título y texto principal-->
+                                <div class="col-md-8">
+                                    <h2>El corte perfecto</h2>
+                                    <p>Cortar las verduras correctamente es fundamental para que se cocinen de manera uniforme y se vean apetitosas. Comienza con un buen cuchillo afilado para mayor precisión. Lava bien las verduras antes de empezar. Para verduras como la cebolla, haz cortes horizontales y verticales antes de picar en trozos pequeños. Al cortar el tomate, asegúrate de usar un cuchillo de sierra para evitar que se aplaste. Para las hojas como la espinaca, haz cortes delicados para mantener su forma. Los champiñones deben cortarse en láminas finas para que se cocinen rápidamente. Cada corte, hecho con cuidado, resalta la frescura y la textura de cada verdura.</p>
+                    
+                                    <div class="d-flex justify-content-start gap-3">
+                                        <div class="icono">
+                                            <i class="fas fa-share-alt fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-thumbs-up fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-arrow-right fa-1x"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    
+                        <!--Contenedor 5-->
+                        <div class="p-3 fondo-gris-claro rounded mb-4">
+                            <div class="row">
+                                <!-- Columna de imagen-->
+                                <div class="col-md-4">
+                                    <img src="assets/img/imagen-cocina-pasta.jpg" alt="Imagen pasta casera hecha a mano" class="img-fluid">
+                                </div>
+                    
+                                <!--Columna de título y texto principal-->
+                                <div class="col-md-8">
+                                    <h2>La importancia de las buenas sartenes y ollas</h2>
+                                    <p>Las buenos sartenes y ollas son esenciales para una cocina de calidad, ya que garantizan una distribución uniforme del calor. Al usar utensilios de calidad, los alimentos se cocinan de manera más eficiente, evitando que se quemen o queden crudos. Las sartenes de hierro fundido, por ejemplo, mantienen el calor por más tiempo, lo que permite cocinar a fuego lento sin perder sabor. Las ollas con fondo grueso ayudan a evitar que los ingredientes se peguen o se cocinen de manera desigual. Con las herramientas adecuadas, cada platillo se transforma en una experiencia culinaria perfecta. Una buena olla o sartén refleja el cariño y cuidado con el que preparas tus comidas.</p>
+                    
+                                    <div class="d-flex justify-content-start gap-3">
+                                        <div class="icono">
+                                            <i class="fas fa-share-alt fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-thumbs-up fa-1x"></i>
+                                        </div>
+                                        <div class="icono">
+                                            <i class="fas fa-arrow-right fa-1x"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--botón ver más-->
+                    <div class="d-flex justify-content-center mb-4">
+                        <a href="about.html" class="btn boton-verde">Ver más</a>                   
+                    </div>                                       
+
+                </article>
+            </section>
+
+
+            <!--seccion fondo verde rrss-->
+            <section>
+                <article>
+                    <div class="fondo-verde p-5">
+                        <!--título-->
+                        <div class="container mb-5 text-center">
+                            <h2 class="fw-bold mt-5 mb-5">Síguenos en redes sociales</h2>
+            
+                            <div class="row justify-content-center">
+                                <div class="col-md-4 d-flex flex-column align-items-center mb-4">
+                                    <i class="fab fa-facebook-f fa-5x mb-2"></i>
+                                    <span>Facebook</span>
+                                </div>
+            
+                                <div class="col-md-4 d-flex flex-column align-items-center mb-4">
+                                    <i class="fab fa-twitter fa-5x mb-2"></i>
+                                    <span>X (Twitter)</span>
+                                </div>
+            
+                                <div class="col-md-4 d-flex flex-column align-items-center mb-4">
+                                    <i class="fab fa-instagram fa-5x mb-2"></i>
+                                    <span>Instagram</span>
+                                </div>
+            
+                                <div class="col-md-4 d-flex flex-column align-items-center mb-4">
+                                    <i class="fab fa-linkedin-in fa-5x mb-2"></i>
+                                    <span>LinkedIn</span>
+                                </div>
+            
+                                <div class="col-md-4 d-flex flex-column align-items-center mb-4">
+                                    <i class="fab fa-youtube fa-5x mb-2"></i>
+                                    <span>YouTube</span>
+                                </div>
+            
+                                <div class="col-md-4 d-flex flex-column align-items-center mb-4">
+                                    <i class="fab fa-pinterest fa-5x mb-2"></i>
+                                    <span>Pinterest</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            
+            <!--seccion cocineros-->
+            <section>
+                <article>
+                    <div class="fondo-seminegro p-5">
+                        <div class="container">
+                           
+                            <h2 class="fw-bold text-white">Cocineros destacados</h2>
+                            
+                            <!--Contenedor de imágenes-->
+                            <div class="row mt-4">
+                                
+                                <div class="col-md-4">
+                                    <div class="position-relative">
+                                        <img src="assets/img/fotografia-palmito-soto.jpg" class="img-fluid" alt="fotografia cocinero Palmito Soto">
+                                        <div class="position-absolute bottom-0 left-0 p-3 text-white w-100">
+                                            <h3>Palmito Soto</h3>
+                                            <p>Cocinero de Tik tok</p>
+                                        </div>
+                                    </div>
+                                </div>
+                        
+                            
+                                <div class="col-md-4">
+                                    <div class="position-relative">
+                                        <img src="assets/img/fotografia-paprika-y-melon.jpg" class="img-fluid" alt="Fotografia pareja cocinando">
+                                        <div class="position-absolute bottom-0 left-0 p-3 text-white w-100">
+                                            <h3>Paprika y Melón</h3>
+                                            <p>Ganadores de MasterChef</p>
+                                        </div>
+                                    </div>
+                                </div>
+                        
+                            
+                                <div class="col-md-4">
+                                    <div class="position-relative">
+                                        <img src="assets/img/fotografia-palta-reina.jpg" class="img-fluid" alt="Fotografia cocinera feliz">
+                                        <div class="position-absolute bottom-0 left-0 p-3 text-white w-100">
+                                            <h3>Palta Reina</h3>
+                                            <p>Alumna de gastronomía</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!--Seccion entrevista-->
+
+            <section>
+                <article>
+                    <div class="custom-container d-flex justify-content-center align-items-end">                        
+                        <div class="container">                            
+                            <p class="text-white fst-italic">"Cocinar es esencial para la salud física al proporcionar nutrientes, y también beneficia la salud mental al fomentar el mindfulness y la creatividad. Es un acto de autocuidado que fortalece nuestra conexión con la comida y el bienestar".</p>
+                            <p class="text-white fw-bold">Pamela Lagos, psicóloga y cocinera</p>
+                        
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!--sección fondo verde-->
+            <section>
+                <article>
+                    <div class="fondo-verde d-flex align-items-center justify-content-center">
+                        <div class=" align-items-center justify-content-center">                                       
+                            <h3 class="text-white display-1 fw-bold">"Únete al blog de cocina <br> más exitoso de 2025"</h3>                          
+                        </div>
+
+                        <!--Button trigger modal-->
+            
+                        <button type="button" class="btn boton-modal" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        Esto es un modal
+                        </button>
+                
+                        <!-- Modal -->
+                        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                        <div class="modal-content">
+                        <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Título del modal</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                        Texto interno del modal
+                        </div>
+                        <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Volver</button>
+                        <button type="button" class="btn boton-verde">Aceptar</button>
+                        </div>
+
+                    </div>                    
+                </article>
+            </section>
+
+            <!--seccion recetas-->
+            <section>
+                <article>
+                    <div class="fondo-seminegro p-5">
+                        <div class="container">
+                           
+                            <h2 id="listado" class="fw-bold text-white">Recetas</h2>
+                            
+                            <!--Contenedor de imágenes-->
+                            <div class="row mt-4">
+                                
+                                <div class="col-md-4">
+                                    <div class="position-relative">
+                                        <img src="assets/img/imagen-salmon.jpg" class="img-fluid" alt="fotografia plato de salmon">
+                                        <div class="position-absolute bottom-0 left-0 p-3 text-white w-100">
+                                            <h3>Salmón al curry y especias</h3>
+                                            <a href="#"class="text-white">Ver receta completa</a>
+                                        </div>
+                                    </div>
+                                </div>
+                        
+                            
+                                <div class="col-md-4">
+                                    <div class="position-relative">
+                                        <img src="assets/img/imagen-fajitas.jpg" class="img-fluid" alt="Fotografia fajitas">
+                                        <div class="position-absolute bottom-0 left-0 p-3 text-white w-100">
+                                            <h3>Fajitas con camarones</h3>
+                                            <a href="#"class="text-white">Ver receta completa</a>
+                                        </div>
+                                    </div>
+                                </div>
+                        
+                            
+                                <div class="col-md-4">
+                                    <div class="position-relative">
+                                        <img src="assets/img/imagen-hamburguesa.jpg" class="img-fluid" alt="Fotografia hamburguesa">
+                                        <div class="position-absolute bottom-0 left-0 p-3 text-white w-100">
+                                            <h3>Hamburguesa saludable</h3>
+                                            <a href="#"class="text-white">Ver receta completa</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!--seccion newsletter-->
+
+            <section>
+                <article id="suscribete">
+                    <div class="fondo-newsletter d-flex align-items-center justify-content-center">
+                        <div class=" align-items-center justify-content-center">                                       
+                            <h3>Suscríbete a nuestro Newsletter</h3>
+                            <p>Únete a nuestro boletín semanal y recibe actualizaciones increibles</p>
+                            <form class="row g-3">
+                                
+                                <div class="col-auto">
+                                  <label for="inputPassword2" class="visually-hidden">Ingresa tu correo</label>
+                                  <input type="e-mail" class="form-control" id="inputPassword2" placeholder="Ingresa tu correo">
+                                </div>
+                                <div class="col-auto">
+                                  <button type="submit" class="btn btn-dark ">Suscríbete</button>
+                                </div>
+                              </form>                             
+                                                    
+                        </div>
+                      </div>
+                </article>
+            </section>      
+
+        </main>                
+        <footer class="fondo-seminegro text-white py-5">
+            <div class="container">
+                        <!--columnas de arriba-->
+                <div class="row text-center text-md-start mb-5">
+                            <div class="col-12 col-md-4">
+                                <p>Dirección comercial</p>
+                                <h4 class="txt-verde">742 Evergreen Terrace, Springfield. </h4>
+                            </div>
+
+                            <div class="col-12 col-md-4">
+                                <p>Contacto para aportes</p>
+                                <h4 class="txt-verde">recetario@recetario.cl</h4>
+                            </div>
+
+                            <div class="col-12 col-md-4">
+                                <p>Reclamos y sugerencias</p>
+                                <h4 class="txt-verde">reclamos@recetario.cl </h4>
+                            </div>
+                        </div>
+            
+                        <!--columnas de abajo-->
+                        <div class="row text-center text-md-between">
+                            <div class="col-12 col-md-6">
+                                <a href="#" class="text-white text-decoration-none">Recetario SpA &copy; 2025. Todos los derechos reservados.</a>
+                            </div>
+
+                            <div class="col-12 col-md-6">                                
+                                <a href="#" class="text-white text-decoration-none">Política de privacidad</a>
+                            </div>
+
+                        </div>
+                    </div>           
+                
+            </div>
+        </footer>
+        <!--script de bootstrap-->
+        <script src="assets/node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    </body>
+</html>
